@@ -1,0 +1,350 @@
+/* General body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    max-height: 80px;
+    margin-right: 20px;
+}
+
+header h1 {
+    font-size: 2.5em; /* Iets groter voor meer nadruk */
+    font-weight: bold;
+    letter-spacing: 1.5px; /* Breder voor een luxe gevoel */
+    color: #333; /* Donkere, neutrale kleur voor leesbaarheid */
+    text-align: center; /* Zorgt voor een gecentreerde header */
+    text-transform: uppercase; /* Alle letters in hoofdletters voor meer impact */
+    margin: 20px 0; /* Ruimte boven en onder */
+    line-height: 1.4; /* Biedt betere leesbaarheid bij meerdere regels */
+    background: linear-gradient(90deg, #ffffff, #e8e2e3); /* Kleurovergang voor de tekst */
+    -webkit-background-clip: text; /* Alleen de tekst kleurt met de achtergrond */
+    -webkit-text-fill-color: transparent; /* Zorgt ervoor dat alleen de tekst de kleuren toont */
+    transition: transform 0.3s ease; /* Smooth overgang voor hover-effect */
+}
+
+/* Hover-effect */
+header h1:hover {
+    transform: scale(1.05); /* Vergroot de tekst iets bij hover */
+    color: #ff4b2b; /* Verandert naar een enkele kleur bij hover */
+}
+
+video {
+    width:350px;
+    height:350px;
+}
+/* Navigation styling */
+nav {
+    background-color: #333;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+/* Content section styling */
+.content {
+    padding: 20px;
+    
+    flex-grow: 1;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+    
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+img {
+    width: 250px;
+    height: auto; /* Zorgt ervoor dat de hoogte proportioneel blijft */
+    border-radius: 15px; /* Maakt de hoeken afgerond */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Mooie schaduw voor een zwevend effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth overgang voor hover-effect */
+}
+
+/* Hover-effect */
+img:hover {
+    transform: scale(1.05); /* Vergroot de afbeelding iets bij hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Schaduw wordt intenser bij hover */
+}
+
+/* Optionele styling voor afbeeldingen met links */
+img + a {
+    text-decoration: none;
+    color: #333;
+}
+
+img + a:hover {
+    color: #0077cc; /* Optioneel: linkkleur verandert bij hover */
+}
+
+/* Albums styling */
+.albums {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.album-details {
+    display: flex;
+    align-items: center;
+
+}
+.album {
+    align-items: center;
+    width: max-content;
+    height: fit-content;
+    display: flex;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.album:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.album h3 {
+    width: 300px;
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* Footer styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+/* Contact form styling */
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    background-color: #333;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .albums {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .album {
+        width: 80%;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header h1 {
+        font-size: 1.5em;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
+/* Basic styles for navbar */
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333; /* dark background */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+/* Styling the list items */
+.navbar li {
+    margin: 0 15px; /* space between items */
+}
+
+/* Styling the links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    display: block;
+}
+
+/* Hover effect for the links */
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+/* Algemene stijl voor de tabel */
+.zebra-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    margin: 20px 0;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+/* Tabelkopstijl */
+.zebra-table th {
+    background-color: #333;
+    color: #fff;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Rijstijl */
+.zebra-table td {
+    padding: 12px 15px;
+    text-align: left;
+    color: #333;
+}
+
+/* Afwisselende achtergrondkleuren voor rijen */
+.zebra-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.zebra-table tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover-effect voor rijen */
+.zebra-table tr:hover {
+    background-color: #ffcccc; /* Lichtrode hover-kleur */
+    cursor: pointer;
+}
+
+/* Links in de tabel */
+.zebra-table a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+.zebra-table a:hover {
+    text-decoration: underline;
+    color: #0056a3;
+}
+
+/* Afbeeldingen in de tabel */
+.zebra-table img {
+    height: 20px;
+    width: auto;
+    vertical-align: middle;
+}
+
+/* Tabelrand voor betere leesbaarheid */
+.zebra-table tr td, 
+.zebra-table tr th {
+    border: 1px solid #ddd;
+}
